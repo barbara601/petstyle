@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="./output.css" rel="stylesheet">
+  <title>Pet&Style</title>
+  <link rel="icon" href="dog.png" type="image/png">
+</head>
+<body class="bg-[#f3ebe3] text-[#6f442a]"> <!--cores base, fundo e texto-->
+<!--navbar-->
+<nav class="bg-[#1e5555] text-white">
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+    <a href="#home" class="flex items-center">
+      <img src="logo.png" alt="Logo Pet&Style" class="h-20 w-auto">
+    </a>
+    <ul class="hidden md:flex gap-8 font-medium">
+      <li><a href="#home" class="hover:text-[#f4ad47]">Home</a></li>
+      <li><a href="#sobre" class="hover:text-[#f4ad47]">Sobre</a></li>
+      <li><a href="#produtos" class="hover:text-[#f4ad47]">Produtos</a></li>
+      <li><a href="#depoimentos" class="hover:text-[#f4ad47]">Depoimentos</a></li>
+      <li><a href="#contato" class="hover:text-[#f4ad47]">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+<!--hero-->
+<header id="home" class="h-[70vh] flex items-center justify-center text-center text-white" style="background: url(hero.jpg) center/cover no-repeat;">
+  <div class="p-8 rounded-xl">
+    <h1 class="text-4xl md:text-5xl font-bold uppercase mb-4">Bem-vindo à Pet&Style</h1>
+    <p class="max-w-xl mx-auto mb-6">Produtos modernos, confortáveis e cheios de personalidade para deixar o dia a dia do seu pet ainda mais especial.</p>
+    <a href="#contato" class="bg-[#f4ad47] hover:bg-[#bd7438] transition px-6 py-3 rounded-lg font-semibold text-[#6f442a]">Agendar</a>
+  </div>
+</header>
+<main>
+<!--sobre-->
+<section id="sobre" class="py-16">
+  <div class="max-w-4xl mx-auto text-center px-6">
+    <h2 class="text-3xl font-bold mb-4 text-[#1e5555]">Sobre Nós</h2>
+    <p>Na Pet&Style, cada detalhe é pensado para quem acredita que estilo também faz parte do universo pet. Reunimos produtos que combinam design, conforto e personalidade.</p>
+  </div>
+</section>
+<!--produtos-->
+<section id="produtos" class="py-16 bg-[#bd7438]">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-10 text-white">Nossos Produtos</h2>
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <!--cards-->
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="banhoetosa.jpg" class="w-full h-40 object-cover rounded-t-xl" alt="banho e tosa">
+        <div class="p-5 flex flex-col">
+          <h3 class="font-semibold text-lg mb-2 text-[#6f442a]">Banho e Tosa</h3>
+          <p class="text-sm mb-4">Um serviço completo de higiene e estilo, com cortes modernos que valorizam a personalidade do pet.</p>
+          <a href="#" class="mt-auto text-[#1e5555] font-semibold hover:text-[#bd7438]">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="roupaseacessorios.jpg" class="w-full h-40 object-cover rounded-t-xl object-top" alt="roupas e acessórios">
+        <div class="p-5 flex flex-col">
+          <h3 class="font-semibold text-lg mb-2 text-[#6f442a]">Roupas e acessórios</h3>
+          <p class="text-sm mb-4">Bandanas, laços, gravatas, roupinhas e coleiras com design moderno para deixar o pet ainda mais charmoso.</p>
+          <a href="#" class="mt-auto text-[#1e5555] font-semibold hover:text-[#bd7438]">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="spa.png" class="w-full h-40 object-cover rounded-t-xl" alt="spa">
+        <div class="p-5 flex flex-col">
+          <h3 class="font-semibold text-lg mb-2 text-[#6f442a]">Spa</h3>
+          <p class="text-sm mb-4">Tratamento com hidratação da pelagem, massagem relaxante e cuidados especiais para um visual saudável e elegante.</p>
+          <a href="#" class="mt-auto text-[#1e5555] font-semibold hover:text-[#bd7438]">Saiba mais</a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow hover:shadow-lg transition">
+        <img src="plano.jpg" class="w-full h-40 object-cover rounded-t-xl" alt="plano fashion pet">
+        <div class="p-5 flex flex-col">
+          <h3 class="font-semibold text-lg mb-2 text-[#6f442a]">Plano Fashion Pet</h3>
+          <p class="text-sm mb-4">Assinatura mensal com banho & tosa, hidratação, finalização estilizada e um acessório exclusivo para manter o visual sempre em dia.</p>
+          <a href="#" class="mt-auto text-[#1e5555] font-semibold hover:text-[#bd7438]">Saiba mais</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!--depoimentos-->
+<section id="depoimentos" class="py-16">
+  <div class="max-w-3xl mx-auto text-center px-6 relative w-full overflow-hidden">
+    <h2 class="text-3xl font-bold mb-8 text-[#1e5555]">Depoimentos</h2>
+    <div class="space-y-6">
+        <p class="bg-white shadow p-6 rounded-lg border-l-4 border-[#f4ad47]">“Meu pet nunca esteve tão estiloso e bem cuidado. Amei a experiência!”</p>
+        <p class="bg-white shadow p-6 rounded-lg border-l-4 border-[#f4ad47]">“Atendimento incrível e produtos lindos. Viramos clientes fiéis!”</p>
+        <p class="bg-white shadow p-6 rounded-lg border-l-4 border-[#f4ad47]">“O banho e a tosa ficaram perfeitos, super modernos!”</p>
+        <p class="bg-white shadow p-6 rounded-lg border-l-4 border-[#f4ad47]">“Qualidade e carinho em cada detalhe. Recomendo muito!”</p>
+    </div>
+  </div>
+</section>
+<!--contato-->
+<section id="contato" class="py-16 bg-[#6f8069]">
+  <div class="max-w-xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-center mb-8 text-white">Contato</h2>
+    <div class="text-center text-white mb-6">
+        <p>Email: contato@petstyle.com</p>
+        <p>Telefone: (24) 99999-9999</p>
+    </div>
+    <!--formulário-->
+    <form class="space-y-4">
+        <label for="nome" class="block text-sm font-medium text-white">Nome</label>
+        <input type="text" id="nome" name="nome" class="w-full border border-[#f4ad47]/40 rounded-lg p-3 bg-white">
+        <label for="email" class="block text-sm font-medium text-white">Email</label>
+        <input type="email" id="email" name="email" class="w-full border border-[#f4ad47]/40 rounded-lg p-3 bg-white">
+        <label for="mensagem" class="block text-sm font-medium text-white">Mensagem</label>
+        <textarea rows="4" id="mensagem" name="mensagem" class="w-full border border-[#f4ad47]/40 rounded-lg p-3 bg-white"></textarea>
+        <button class="w-full bg-[#1e5555] hover:bg-[#123f3f] text-white py-3 rounded-lg font-semibold">Enviar</button>
+    </form>
+  </div>
+</section>
+</main>
+<!--rodapé-->
+<footer class="bg-[#6f442a] text-white text-center py-4">
+  <p>&copy; 2024 Pet&Style Todos os direitos reservados.</p>
+</footer>
+</body>
+</html>
